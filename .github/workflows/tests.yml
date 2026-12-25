@@ -3,7 +3,7 @@ name: Test
 on:
   push:
     branches: [main]
-    path-ignore:
+    paths-ignore:
       - "**.md"
       - "LICENSE.txt"
       - "docs/**"
