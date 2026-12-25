@@ -1,3 +1,5 @@
+[🇻🇳 Tiếng Việt | [English](README.en.md)]
+
 # Sourcetrail
 
 *__Lưu ý:__ Đây là dự án tiếp tục duy trì từ dự án [CoatiSoftware/Sourcetrail](https://github.com/CoatiSoftware/Sourcetrail) đã bị dừng phát triển từ năm 2021.*
@@ -16,7 +18,7 @@ Sourcetrail là phần mềm:
 
 Để cài đặt Sourcetrail trên máy, bạn có thể tải bản cài đặt phù hợp với hệ điều hành trên máy tại [Releases](https://github.com/PhongLamBaoMat/Sourcetrail/releases) và tiến hành cài đặt.
 
-Sau khi hoàn thành tiến trình cài đặt, làm theo [Hướng dẫn sử dụng](DOCUMENTATION.md#hướng-dẫn-sử-dụng) để làm quen với Sourcetrail.
+Sau khi hoàn thành tiến trình cài đặt, làm theo [Bắt đầu sử dụng](https://phonglambaomat.github.io/posts/huong-dan-su-dung-sourcetrail/#b%E1%BA%AFt-%C4%91%E1%BA%A7u-s%E1%BB%AD-d%E1%BB%A5ng) để làm quen với Sourcetrail.
 
 ## Báo cáo lỗi
 

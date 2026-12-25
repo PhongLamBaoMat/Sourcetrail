@@ -1,3 +1,5 @@
+[[🇻🇳 Tiếng Việt](README.md) | English]
+
 # Sourcetrail
 
 *__Important Note:__ This project was archived by the original autors and maintainers of Sourcetrail by the end of 2021. We forked the project to continue maintaining it.*
@@ -16,7 +18,7 @@ Sourcetrail is:
 
 To setup Sourcetrail on your machine, you can either download the respective build for your operating system from our list of [Releases](https://github.com/PhongLamBaoMat/Sourcetrail/releases) and install it on your machine, or use one of the following package managers:
 
-After your installation is complete, follow our [Quick Start Guide](DOCUMENTATION.en.md#getting-started) to get to know Sourcetrail.
+After your installation is complete, follow our [Quick Start Guide](https://phonglambaomat.github.io/posts/sourcetrail-user-guide/#getting-started) to get to know Sourcetrail.
 
 ## How to Report Issues
 
